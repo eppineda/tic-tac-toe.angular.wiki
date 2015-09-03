@@ -11,3 +11,8 @@
 * playing
 * win
 * draw
+
+## Firebase schema
+Consists of two  kinds of records:
+* games - games in session
+* waiting - players waiting to play. i expect this will contain, at most, exactly one (1) record, but who knows how the game will behave under load.
