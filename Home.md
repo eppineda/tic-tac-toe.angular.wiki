@@ -4,5 +4,3 @@
 * playing
 * win
 * draw
-
-***
