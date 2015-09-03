@@ -7,12 +7,12 @@
 4. if you are the only person waiting, wait, until another player arrives or leave when you get bored
 
 ## Game Status is one of 3 possible values
-* waiting
-* playing
-* win
-* draw
+*    waiting
+*    playing
+*    win
+*    draw
 
 ## Firebase schema
 Consists of two  kinds of records:
 * <code>games</code> - games in session
-* waiting - players waiting to play. i expect this will contain, at most, exactly one (1) record, but who knows how the game will behave under load.
+* <code>waiting</code> - players waiting to play. i expect this will contain, at most, exactly one (1) record, but who knows how the game will behave under load.
