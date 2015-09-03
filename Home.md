@@ -15,6 +15,6 @@
 ## Firebase schema
 Consists of two  kinds of records:
 * <code>games</code> - games in session
-* <code>waiting</code> - players waiting to play. i expect this will contain, at most, exactly one (1) record, but who knows how the game will behave under load.
+* <code>waiting</code> - players waiting to play. i expect this will contain, at most, exactly one (1) record, however latencies with the network or, perhaps, firebase itself can result in a list size of greater than one.
 ![sample firebase records]
 (https://github.com/eppineda/tic-tac-toe.angular/blob/master/wiki/firebase.png)
