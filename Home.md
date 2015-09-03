@@ -17,3 +17,4 @@ Consists of two  kinds of records:
 * <code>games</code> - games in session
 * <code>waiting</code> - players waiting to play. i expect this will contain, at most, exactly one (1) record, but who knows how the game will behave under load.
 ![sample firebase records]
+(https://github.com/eppineda/tic-tac-toe.angular/blob/master/wiki/firebase.png)
