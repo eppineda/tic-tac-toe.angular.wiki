@@ -6,7 +6,7 @@
 3. if another playing is already waiting to play, join that person and start a game
 4. if you are the only person waiting, wait, until another player arrives or leave when you get bored
 
-## Game Status is one of 3 possible values
+## Game Status is one of 4 possible values
 * <code>waiting</code> - game created, but no one has taken a turn yet
 * <code>playing</code> - game in play
 * <code>win</code> - game ended with a winner
